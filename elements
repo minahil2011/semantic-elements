@@ -1,0 +1,38 @@
+<html>
+    <header>
+        <h1>
+            Navigational Links
+        </h1>
+        <nav>
+        <ul>
+            <li><a href=#home>Home</a></li>
+            <li><a href=#posts>Posts</a></li>
+            <li><a href=#contacts>Contacts</a></li>
+        </ul>
+        </nav>
+        <main>
+            <section>
+                <article>
+                    <h2>
+                        Facts about Dogs
+                    </h2>
+                    <p>
+                        Dogs are intelligent, loyal companions evolved from wolves, known for their incredible sense of smell (40x better than humans!), unique nose prints, ability to learn commands, and even smell human emotions and diseases, while also dreaming and having their own paw dominance, but they sweat through their paws and are born blind and deaf. 
+                    </p>
+                </article>
+                <aside>
+                    <p>
+                        The dog is a domesticated descendant of the gray wolf. Also called the domestic dog, it was selectively bred from a population of wolves during the Late Pleistocene by hunter-gatherers. Dogs were the first species to be domesticated over 14,000 years ago, before the development of agriculture. 
+                    </p>
+                </aside>
+            </section>
+            <figure>
+                <img src="https://d3544la1u8djza.cloudfront.net/APHI/Blog/2021/07-06/small+white+fluffy+dog+smiling+at+the+camera+in+close-up-min.jpg">
+                <fig caption>A cute Dog</fig>
+            </figure>
+        </main>
+    </header>
+        <footer>
+            Contact me at "+92 346 6921109"
+        </footer>
+</html>
